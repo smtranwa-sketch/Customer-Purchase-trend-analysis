@@ -1,4 +1,4 @@
-# Models for Customer Analytics
+# Models for Customer Analyticss
 
 ## Summarizing Buyer Behavior
 
